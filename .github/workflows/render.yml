@@ -1,0 +1,46 @@
+name: render
+on:
+  push:
+    paths: ['engine/**','proj/**','shard.py','.github/workflows/render.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: |
+          sudo apt-get update -q
+          sudo apt-get install -yq ffmpeg libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 libfribidi0
+          pip install -q bpy==5.3.1 numpy scipy opencv-python-headless pillow
+      - run: python3 shard.py ${{ matrix.part }} 20
+      - uses: actions/upload-artifact@v4
+        with: {name: 'frames-${{ matrix.part }}', path: proj/out/frames, retention-days: 3}
+  join:
+    needs: render
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: |
+          sudo apt-get update -q
+          sudo apt-get install -yq ffmpeg libfribidi0
+          pip install -q numpy scipy opencv-python-headless pillow
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'frames-*', path: proj/out/frames, merge-multiple: true}
+      - run: python3 engine/scripts/post.py proj/episode.json
+      - run: |
+          mkdir -p video && cp proj/out/teesri_dastak.mp4 video/
+          git config user.name github-actions && git config user.email github-actions@users.noreply.github.com
+          git add video && git commit -m "Add rendered video" && git push

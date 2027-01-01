@@ -1,0 +1,1418 @@
+{
+ "name": "teesri_dastak",
+ "aspect": "9:16",
+ "mode": "turbo",
+ "brightness": 1.25,
+ "title": [
+  [
+   "तीसरी",
+   "white"
+  ],
+  [
+   "दस्तक",
+   "red"
+  ]
+ ],
+ "cast": {
+  "ravi": {
+   "base": "young_man",
+   "skin": "wheat",
+   "hair": {
+    "style": "messy"
+   },
+   "top": {
+    "style": "sweater",
+    "color": [
+     0.11,
+     0.115,
+     0.125
+    ]
+   },
+   "bottom": {
+    "style": "pants",
+    "color": [
+     0.05,
+     0.06,
+     0.1
+    ]
+   },
+   "caption": "white"
+  },
+  "dadi": {
+   "base": "old_woman",
+   "skin": "wheat",
+   "head": "shawl",
+   "shawl": {
+    "color": [
+     0.48,
+     0.47,
+     0.45
+    ],
+    "border": [
+     0.62,
+     0.6,
+     0.56
+    ]
+   },
+   "top": {
+    "style": "kurta",
+    "color": [
+     0.45,
+     0.44,
+     0.42
+    ]
+   },
+   "bottom": {
+    "style": "long",
+    "color": [
+     0.45,
+     0.44,
+     0.42
+    ]
+   },
+   "wrinkles": 0.25,
+   "glasses": true,
+   "caption": "white"
+  }
+ },
+ "shots": [
+  {
+   "set": "room",
+   "frame": "full",
+   "door": true,
+   "who": [],
+   "cam": {
+    "lens": 30,
+    "keys": [
+     [
+      0,
+      [
+       0.9,
+       -0.2,
+       1.55
+      ],
+      [
+       1.15,
+       3.05,
+       1.35
+      ]
+     ],
+     [
+      4,
+      [
+       1.05,
+       0.8,
+       1.45
+      ],
+      [
+       1.2,
+       3.05,
+       1.2
+      ]
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "knock",
+     2.3,
+     1
+    ]
+   ],
+   "id": "s01",
+   "dur": 4.18,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "रात के ठीक दो बजे मेरे दरवाज़े पर दस्तक हुई।",
+     "voice": "voice/01.wav",
+     "at": 0,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "insert",
+   "door": [
+    [
+     0.0,
+     0.5
+    ]
+   ],
+   "who": [],
+   "cam": {
+    "lens": 38,
+    "keys": [
+     [
+      0,
+      [
+       1.0,
+       1.65,
+       1.3
+      ],
+      [
+       1.22,
+       3.05,
+       1.15
+      ]
+     ],
+     [
+      4,
+      [
+       1.05,
+       1.85,
+       1.27
+      ],
+      [
+       1.22,
+       3.05,
+       1.15
+      ]
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "knock",
+     0.0,
+     1
+    ]
+   ],
+   "id": "s02",
+   "dur": 1.54,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "एक बार…",
+     "voice": "voice/02.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "close",
+   "who": [
+    {
+     "id": "ravi",
+     "at": [
+      -0.1,
+      1.0
+     ],
+     "expr": {
+      "wide": [
+       [
+        0,
+        0.2
+       ],
+       [
+        0.8,
+        0.9
+       ]
+      ],
+      "browup": 0.5
+     },
+     "look": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0.5,
+       -18,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "knock",
+     0.0,
+     1
+    ],
+    [
+     "heart",
+     0.4,
+     1.2
+    ]
+   ],
+   "side": -0.1,
+   "id": "s03",
+   "dur": 1.45,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "फिर दूसरी बार।",
+     "voice": "voice/03.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "close",
+   "warm": true,
+   "who": [
+    {
+     "id": "dadi",
+     "sway": 0,
+     "at": [
+      0.5,
+      1.1
+     ],
+     "expr": {
+      "smile": 0.6
+     }
+    }
+   ],
+   "id": "s04",
+   "dur": 1.78,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "dadi",
+     "text": "दादी ने कहा था,",
+     "voice": "voice/04.wav",
+     "at": 0.17,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "medium",
+   "warm": true,
+   "who": [
+    {
+     "id": "dadi",
+     "sway": 0,
+     "at": [
+      0.5,
+      1.1
+     ],
+     "expr": {
+      "smile": [
+       [
+        0,
+        0.3
+       ],
+       [
+        2,
+        0.0
+       ]
+      ],
+      "worry": 0.6
+     },
+     "gesture": "raise"
+    }
+   ],
+   "id": "s05",
+   "dur": 3.61,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "dadi",
+     "text": "\"बेटा,",
+     "voice": "voice/05.wav",
+     "at": 0.17,
+     "gap": 0
+    },
+    {
+     "who": "dadi",
+     "text": "तीसरी दस्तक से पहले दरवाज़ा मत खोलना।\"",
+     "voice": "voice/06.wav",
+     "at": 1.07,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "close",
+   "warm": true,
+   "key": "left",
+   "who": [
+    {
+     "id": "ravi",
+     "at": [
+      -0.3,
+      1.1
+     ],
+     "expr": {
+      "browup": 0.7
+     },
+     "tilt": 6
+    }
+   ],
+   "id": "s06",
+   "dur": 1.32,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "मैंने पूछा,",
+     "voice": "voice/07.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "extreme",
+   "warm": true,
+   "key": "left",
+   "who": [
+    {
+     "id": "ravi",
+     "at": [
+      -0.3,
+      1.1
+     ],
+     "expr": {
+      "browup": 0.9
+     }
+    }
+   ],
+   "id": "s07",
+   "dur": 1.7,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "\"और तीसरी के बाद?\"",
+     "voice": "voice/08.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "medium",
+   "warm": true,
+   "who": [
+    {
+     "id": "dadi",
+     "sway": 0,
+     "at": [
+      0.5,
+      1.1
+     ],
+     "look": [
+      [
+       0,
+       0,
+       -8
+      ],
+      [
+       0.6,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "id": "s08",
+   "dur": 1.48,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "dadi",
+     "text": "दादी बोलीं,",
+     "voice": "voice/09.wav",
+     "at": 0.17,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "close",
+   "warm": true,
+   "who": [
+    {
+     "id": "dadi",
+     "sway": 0,
+     "at": [
+      0.5,
+      1.1
+     ],
+     "expr": {
+      "worry": 0.5
+     },
+     "nod": -6
+    }
+   ],
+   "id": "s09",
+   "dur": 1.67,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "dadi",
+     "text": "\"तीसरी के बाद…",
+     "voice": "voice/10.wav",
+     "at": 0.17,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "extreme",
+   "who": [
+    {
+     "id": "dadi",
+     "sway": 0,
+     "at": [
+      0.5,
+      1.1
+     ],
+     "expr": {
+      "smile": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0.5
+       ]
+      ],
+      "wide": 0.4
+     },
+     "nod": -8
+    }
+   ],
+   "sfx": [
+    [
+     "riser",
+     0.2,
+     1.9
+    ]
+   ],
+   "id": "s10",
+   "dur": 2.22,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "dadi",
+     "text": "खोलने की ज़रूरत नहीं पड़ती।\"",
+     "voice": "voice/11.wav",
+     "at": 0.17,
+     "gap": 0
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "full",
+   "door": true,
+   "who": [
+    {
+     "id": "ravi",
+     "at": [
+      0.35,
+      1.9
+     ],
+     "face": 140
+    }
+   ],
+   "cam": {
+    "lens": 34,
+    "keys": [
+     [
+      0,
+      [
+       -1.1,
+       -0.9,
+       1.6
+      ],
+      [
+       0.75,
+       2.6,
+       1.05
+      ]
+     ],
+     [
+      4,
+      [
+       -0.5,
+       0.3,
+       1.5
+      ],
+      [
+       0.95,
+       2.8,
+       1.05
+      ]
+     ]
+    ]
+   },
+   "id": "s11",
+   "dur": 2.61,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "मैं चुपचाप दरवाज़े के पास गया।",
+     "voice": "voice/12.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "close",
+   "door": true,
+   "who": [
+    {
+     "id": "ravi",
+     "at": [
+      0.5,
+      1.9
+     ],
+     "face": 35,
+     "look": [
+      [
+       0,
+       14,
+       0
+      ]
+     ],
+     "expr": {
+      "worry": 0.5
+     }
+    }
+   ],
+   "side": 0.12,
+   "id": "s12",
+   "dur": 2.11,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "बाहर से आवाज़ आई,",
+     "voice": "voice/13.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "insert",
+   "door": true,
+   "gap": {
+    "pallu": true,
+    "hand": true
+   },
+   "who": [],
+   "cam": {
+    "lens": 38,
+    "keys": [
+     [
+      0,
+      [
+       0.75,
+       1.55,
+       1.3
+      ],
+      [
+       0.93,
+       3.0,
+       1.1
+      ]
+     ],
+     [
+      4,
+      [
+       0.8,
+       1.85,
+       1.3
+      ],
+      [
+       0.93,
+       3.0,
+       1.1
+      ]
+     ]
+    ]
+   },
+   "id": "s13",
+   "dur": 1.44,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "\"दरवाज़ा खोल बेटा,",
+     "voice": "voice/14.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "insert",
+   "door": true,
+   "gap": {
+    "eyes": true,
+    "hand": true,
+    "pallu": true
+   },
+   "who": [],
+   "cam": {
+    "lens": 42,
+    "keys": [
+     [
+      0,
+      [
+       0.85,
+       2.15,
+       1.5
+      ],
+      [
+       0.87,
+       3.0,
+       1.42
+      ]
+     ],
+     [
+      4,
+      [
+       0.87,
+       2.4,
+       1.5
+      ],
+      [
+       0.87,
+       3.0,
+       1.42
+      ]
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "breath",
+     0.0
+    ]
+   ],
+   "id": "s14",
+   "dur": 1.77,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "ठंड लग रही है।\"",
+     "voice": "voice/15.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "insert",
+   "who": [],
+   "cam": {
+    "lens": 42,
+    "keys": [
+     [
+      0,
+      [
+       0.3,
+       1.55,
+       1.6
+      ],
+      [
+       0.18,
+       3.08,
+       1.68
+      ]
+     ],
+     [
+      4,
+      [
+       0.22,
+       2.1,
+       1.68
+      ],
+      [
+       0.18,
+       3.08,
+       1.68
+      ]
+     ]
+    ]
+   },
+   "id": "s15",
+   "dur": 1.68,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "वो दादी की आवाज़ थी।",
+     "voice": "voice/16.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "insert",
+   "door": true,
+   "who": [
+    {
+     "id": "ravi",
+     "at": [
+      0.48,
+      2.6
+     ],
+     "face": 100,
+     "sink": 0.12,
+     "gesture": [
+      [
+       0,
+       "rest"
+      ],
+      [
+       0.4,
+       "reach"
+      ]
+     ],
+     "expr": {
+      "blink": 0.35
+     }
+    }
+   ],
+   "cam": {
+    "lens": 36,
+    "keys": [
+     [
+      0,
+      [
+       0.15,
+       0.85,
+       1.35
+      ],
+      [
+       1.0,
+       2.9,
+       1.08
+      ]
+     ],
+     [
+      4,
+      [
+       0.4,
+       1.25,
+       1.3
+      ],
+      [
+       1.05,
+       2.95,
+       1.08
+      ]
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "heart",
+     0.2,
+     2.2
+    ]
+   ],
+   "id": "s16",
+   "dur": 3.0,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "मेरा हाथ कुंडी तक पहुँच गया था।",
+     "voice": "voice/17.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "extreme",
+   "who": [
+    {
+     "id": "ravi",
+     "at": [
+      0.5,
+      1.9
+     ],
+     "expr": {
+      "wide": [
+       [
+        0,
+        0
+       ],
+       [
+        0.9,
+        1
+       ]
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    [
+     "riser",
+     0.0,
+     1.5
+    ]
+   ],
+   "id": "s17",
+   "dur": 1.89,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "तभी मुझे याद आया…",
+     "voice": "voice/18.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "insert",
+   "who": [],
+   "cam": {
+    "lens": 40,
+    "keys": [
+     [
+      0,
+      [
+       0.18,
+       2.25,
+       1.72
+      ],
+      [
+       0.18,
+       3.08,
+       1.72
+      ]
+     ],
+     [
+      4,
+      [
+       0.18,
+       2.5,
+       1.74
+      ],
+      [
+       0.18,
+       3.08,
+       1.72
+      ]
+     ]
+    ]
+   },
+   "big": [
+    [
+     0.9,
+     2.6,
+     "3 साल"
+    ]
+   ],
+   "sfx": [
+    [
+     "hit",
+     0.1
+    ],
+    [
+     "bell",
+     0.1
+    ]
+   ],
+   "id": "s18",
+   "dur": 2.71,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "दादी को गुज़रे तीन साल हो चुके हैं।",
+     "voice": "voice/19.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "full",
+   "door": true,
+   "gap": {
+    "eyes": true,
+    "hand": true
+   },
+   "who": [
+    {
+     "id": "ravi",
+     "at": [
+      0.2,
+      1.5
+     ],
+     "face": 35,
+     "expr": {
+      "wide": 0.9,
+      "browup": 0.6,
+      "open": 0.08
+     },
+     "gesture": "rest"
+    }
+   ],
+   "cam": {
+    "lens": 34,
+    "keys": [
+     [
+      0,
+      [
+       -0.5,
+       -1.5,
+       1.5
+      ],
+      [
+       0.5,
+       2.2,
+       1.05
+      ]
+     ],
+     [
+      4,
+      [
+       -0.65,
+       -2.0,
+       1.55
+      ],
+      [
+       0.5,
+       2.2,
+       1.05
+      ]
+     ]
+    ]
+   },
+   "id": "s19",
+   "dur": 1.47,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "मैं पीछे हटा।",
+     "voice": "voice/20.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "extreme",
+   "who": [
+    {
+     "id": "ravi",
+     "at": [
+      0.1,
+      1.2
+     ],
+     "expr": {
+      "wide": 1,
+      "pucker": 0.35
+     },
+     "breath": true
+    }
+   ],
+   "sfx": [
+    [
+     "heart",
+     0.0,
+     1.2
+    ]
+   ],
+   "id": "s20",
+   "dur": 1.79,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "साँस रोक ली।",
+     "voice": "voice/21.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "full",
+   "door": true,
+   "who": [],
+   "cam": {
+    "lens": 30,
+    "keys": [
+     [
+      0,
+      [
+       0.3,
+       -0.9,
+       1.55
+      ],
+      [
+       0.7,
+       3.05,
+       1.15
+      ]
+     ],
+     [
+      4,
+      [
+       0.35,
+       -0.6,
+       1.52
+      ],
+      [
+       0.7,
+       3.05,
+       1.15
+      ]
+     ]
+    ]
+   },
+   "id": "s21",
+   "dur": 1.78,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "बाहर सन्नाटा छा गया।",
+     "voice": "voice/22.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "full",
+   "who": [
+    {
+     "id": "ravi",
+     "at": [
+      -0.5,
+      1.3
+     ],
+     "face": 0,
+     "turn": [
+      [
+       0,
+       0
+      ],
+      [
+       1.6,
+       0
+      ],
+      [
+       2.6,
+       -25
+      ]
+     ],
+     "expr": {
+      "smile": [
+       [
+        0,
+        0
+       ],
+       [
+        1.2,
+        0.35
+       ],
+       [
+        2.6,
+        0
+       ]
+      ],
+      "blink": [
+       [
+        0,
+        0
+       ],
+       [
+        0.5,
+        0.9
+       ],
+       [
+        1.2,
+        0
+       ]
+      ]
+     }
+    }
+   ],
+   "cam": {
+    "lens": 34,
+    "keys": [
+     [
+      0,
+      [
+       0.2,
+       -1.7,
+       1.55
+      ],
+      [
+       -0.75,
+       1.9,
+       1.05
+      ]
+     ],
+     [
+      4,
+      [
+       0.05,
+       -1.3,
+       1.5
+      ],
+      [
+       -1.0,
+       1.9,
+       1.05
+      ]
+     ]
+    ]
+   },
+   "id": "s22",
+   "dur": 3.6,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "मैंने चैन की साँस ली और बिस्तर की तरफ़ मुड़ा।",
+     "voice": "voice/23.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "extreme",
+   "who": [
+    {
+     "id": "ravi",
+     "at": [
+      -0.9,
+      1.0
+     ],
+     "expr": {
+      "wide": [
+       [
+        0,
+        0.1
+       ],
+       [
+        0.35,
+        1
+       ]
+      ],
+      "browup": 0.8
+     },
+     "look": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0.9,
+       -20,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "knock",
+     0.0,
+     1
+    ]
+   ],
+   "id": "s23",
+   "dur": 2.26,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "तभी तीसरी दस्तक हुई।",
+     "voice": "voice/24.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "insert",
+   "almirah": {
+    "eyes": 9
+   },
+   "who": [],
+   "cam": {
+    "lens": 36,
+    "keys": [
+     [
+      0,
+      [
+       -1.7,
+       -0.1,
+       1.4
+      ],
+      [
+       -2.4,
+       2.2,
+       1.15
+      ]
+     ],
+     [
+      4,
+      [
+       -2.05,
+       0.5,
+       1.4
+      ],
+      [
+       -2.4,
+       2.2,
+       1.25
+      ]
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "riser",
+     0.2,
+     1.6
+    ]
+   ],
+   "id": "s24",
+   "dur": 1.92,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "बाहर से नहीं…",
+     "voice": "voice/25.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  },
+  {
+   "set": "room",
+   "frame": "insert",
+   "almirah": {
+    "eyes": 0.35,
+    "hand": true
+   },
+   "who": [],
+   "cam": {
+    "lens": 40,
+    "keys": [
+     [
+      0,
+      [
+       -2.38,
+       0.85,
+       1.45
+      ],
+      [
+       -2.4,
+       2.0,
+       1.35
+      ]
+     ],
+     [
+      2.5,
+      [
+       -2.38,
+       1.35,
+       1.48
+      ],
+      [
+       -2.4,
+       2.0,
+       1.35
+      ]
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "knock",
+     0.0,
+     1
+    ],
+    [
+     "hit",
+     0.9
+    ],
+    [
+     "breath",
+     0.3
+    ]
+   ],
+   "id": "s25",
+   "dur": 2.309,
+   "tail": 0,
+   "lines": [
+    {
+     "who": "ravi",
+     "text": "अलमारी के अंदर से।",
+     "voice": "voice/26.wav",
+     "at": 0.17,
+     "gap": 0,
+     "narration": true
+    }
+   ]
+  }
+ ]
+}
